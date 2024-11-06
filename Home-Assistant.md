@@ -44,6 +44,32 @@ _All configuration sections assume that HopperHawk has the latest compatible fir
 
 
 ### Example Dashboard
+#### YAML
+```
+type: vertical-stack
+cards:
+  - graph: line
+    type: sensor
+    entity: sensor.hopperhawk_pellets_remaining
+    detail: 1
+    icon: mdi:fire
+    name: Pellets Remaining
+  - type: entities
+    entities:
+      - entity: sensor.hopperhawk_battery_remaining
+        name: Battery Remaining
+      - entity: sensor.hopperhawk_battery_status
+        name: Battery Status
+      - entity: sensor.hopperhawk_battery_voltage
+        name: Battery Voltage
+      - entity: sensor.hopperhawk_hopper_level
+        name: Hopper Level
+      - entity: button.hopperhawk_take_measurement
+        name: Take a Measurement
+title: Pellet Smoker
 
+```
+
+#### Screenshot/Demo
 
 ### Example Automation
