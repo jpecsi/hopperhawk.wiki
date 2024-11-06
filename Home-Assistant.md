@@ -48,6 +48,10 @@ _All configuration sections assume that HopperHawk has the latest compatible fir
 ```
 type: vertical-stack
 cards:
+  - type: custom:mushroom-entity-card
+    entity: input_boolean.smoking
+    tap_action:
+      action: toggle
   - graph: line
     type: sensor
     entity: sensor.hopperhawk_pellets_remaining
@@ -68,8 +72,34 @@ cards:
         name: Take a Measurement
 title: Pellet Smoker
 
+
 ```
 
 #### Screenshot/Demo
+<img width="500" alt="Dashboard" src="https://github.com/user-attachments/assets/ecd63d35-b2fb-4c67-823d-847bb3278b3c">
+
 
 ### Example Automation
+#### YAML
+The below notification will send an alert once the hopper level reaches below 25% capacity. For my own setup, and to reduce false notifications, I created a toggle called "Smoking" that I enable when I turn the smoker on. This automation will check to make sure "Smoking" is enabled before sending an alert.
+
+```
+alias: "[Notify] Pellets Low in Smoker"
+description: ""
+triggers:
+  - trigger: numeric_state
+    entity_id:
+      - sensor.hopperhawk_pellets_remaining
+    below: 25
+conditions:
+  - condition: state
+    entity_id: input_boolean.smoking
+    state: "on"
+actions:
+  - action: notify.joe
+    metadata: {}
+    data:
+      message: Pellets are running low!
+      title: HopperHawk
+mode: single
+```
