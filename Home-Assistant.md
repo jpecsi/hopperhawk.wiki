@@ -24,7 +24,8 @@ _All configuration sections assume that HopperHawk has the latest compatible fir
 
 5. If you do not see the device in the **Discovered** section, click on the `ESPHome` tile - you should see HopperHawk appear as a configurable device
 
-6. 
+6. Once HopperHawk appears as a discoverable device, click `Configure` and add it
+
 
 ### Exposed Entities
 | Entity Name | Entity ID | Data |
