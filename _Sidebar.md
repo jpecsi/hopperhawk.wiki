@@ -6,4 +6,6 @@
 <br>
 
 **Instructions**
-* [[Hardware] Version 1.4](https://github.com/jpecsi/hopperhawk/wiki/%5BInstructions%5D-Hardware-Version-1.4)
+* [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hardware-setup)
+* [Home Assistant](https://github.com/jpecsi/hopperhawk/wiki/home-assistant)
+* [Advanced Configuration](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration)
