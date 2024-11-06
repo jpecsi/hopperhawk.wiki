@@ -63,7 +63,7 @@ GND -> GND
 
 4. Click `Connect` and select the USB Serial connection when prompted
 
-5. Select `Configure Wifi` and enter your credentials when prompted
+5. Click the three stacked dots (on the right side), then select `Configure Wifi` and enter your credentials when prompted
 
 6. Click `Connect` and wait for HopperHawk to connect to your network
 
