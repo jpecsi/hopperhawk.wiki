@@ -11,9 +11,6 @@ HopperHawk is an ESPHome-based smart monitoring device designed for pellet smoke
 _More specific setup/usage instructions are included in this wiki, this section is just an overview_
 
 
-### First Time Setup
-If you buy my hardware, the device will come pre-flashed with HopperHawk firmware. The only required steps will be to configure your wifi credentials using either the built in hotspot/portal or via serial connection to https://web.esphome.io
-
 <br>
 
 ### Home Assistant
