@@ -73,10 +73,7 @@ If you are not using Home Assistant, you should be able to reach the web interfa
 
 
 #### Configure via Wireless
-The serial connection is _technically_ more secure as the built in hotspot/captive portal does not support SSL/TLS so all data is sent unencrypted. However, due to the fact that you are connecting a single device to the hotspot to provide wireless credentials the risk is incredibly low. You'll be able to use the built in hotspot/captive portal in any of the following situations:
-- You are turning HopperHawk on for the first time
-- You just installed the firmware
-- You previously had the device connected, but your wifi network has changed (and the original is no longer available)
+The serial connection is _technically_ more secure as the built in hotspot/captive portal does not support SSL/TLS so all data is sent unencrypted. However, due to the fact that you are connecting a single device to the hotspot to provide wireless credentials the risk is incredibly low. 
 
 1. Turn on HopperHawk and wait 30-45 seconds
 2. A new wifi network will appear `HopperHawk`, connect to it using password `HopperHawk2024`
@@ -86,3 +83,8 @@ The serial connection is _technically_ more secure as the built in hotspot/capti
 6. Proceed to configure the device in Home Assistant
 
 If you are not using Home Assistant, you should be able to reach the web interface using the URL [http://hopperhawk.local](http://hopperhawk.local) if that doesn't work, you will want to go onto your router to see what IP address was assigned. As with anything tech related, if for some reason it doesn't connect try power cycling!
+
+You'll be able to use the built in hotspot/captive portal in any of the following situations:
+- You are turning HopperHawk on for the first time
+- You just installed the firmware
+- You previously had the device connected, but your wifi network has changed (and the original is no longer available)
