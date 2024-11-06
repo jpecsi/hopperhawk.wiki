@@ -9,6 +9,7 @@
 
 Note: _These frequencies can be customized by manually uploading the ESPHome configuration file to a fresh ESPHome install (more information is [provided here](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration))_
 
+<br>
 
 ## Core Components
 
@@ -18,6 +19,7 @@ Note: _These frequencies can be customized by manually uploading the ESPHome con
 | Battery Charge Controller | MCP73871T |
 | Measurement Sensor | TOF10120 |
 
+<br>
 
 ## Schematics & STLs
 | Hardware Version | Compatible Enclosure |
