@@ -1,7 +1,8 @@
-**Main**
+**Details**
 * [Home](https://github.com/jpecsi/hopperhawk/wiki)
 * [Accessories](https://github.com/jpecsi/hopperhawk/wiki/accessories)
 * [Support](https://github.com/jpecsi/hopperhawk/wiki/support)
+* [Technical](https://github.com/jpecsi/hopperhawk/wiki/support)
 
 <br>
 
