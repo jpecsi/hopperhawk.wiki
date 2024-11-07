@@ -24,4 +24,4 @@ Note: _These frequencies can be customized by manually uploading the ESPHome con
 ## Schematics & STLs
 | Hardware Version | Compatible Enclosure |
 | ---------------- | -------------------- |
-| Version 1.4 (03/23/2024) | Case |
+| [Version 1.4 (03/23/2024)](https://github.com/jpecsi/hopperhawk/blob/main/hardware/schematics/HopperHawk_Rev1.4.pdf) | [Case/Enclosure](https://github.com/jpecsi/hopperhawk/tree/main/hardware/enclosure) |
