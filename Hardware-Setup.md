@@ -40,6 +40,8 @@ The firmware is now installed! The next step is connect your device to your home
 ### Connect to Wi-Fi
 
 #### Configure via Serial
+_Note: If you just finished flashing your firmware and everything is still connected, you can skip directly to step 5!_
+
 1. Connect your USB to TTL cable to the 4 pin header on the board (do not plug into your computer yet)
 ```
 5v -> 5v
@@ -52,7 +54,7 @@ GND -> GND
 4. Click `Connect` and select the USB Serial connection when prompted
 5. Click the three stacked dots (on the right side), then select `Configure Wifi` and enter your credentials when prompted
 6. Click `Connect` and wait for HopperHawk to connect to your network
-7. Disconnect the cables proceed to configure the device in Home Assistant
+7. Disconnect the cables [proceed to configure the device in Home Assistant](https://github.com/jpecsi/hopperhawk/wiki/home-assistant)
 
 If you are not using Home Assistant, you should be able to reach the web interface using the URL [http://hopperhawk.local](http://hopperhawk.local) if that doesn't work, you will want to go onto your router to see what IP address was assigned. As with anything tech related, if for some reason it doesn't connect try power cycling!
 
