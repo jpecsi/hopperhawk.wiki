@@ -2,15 +2,14 @@
 _Follow the link in the table below to get hardware specific instructions for your device_
 | Version | Release Date |
 |:--------:|:------------:|
-| [1.4](#version-14) | 03/23/2024 |
+| [1.0](#version-10) | 12/12/2024 |
 
 <br>
 
 
-## Version 1.4
+## Version 1.0
 
 ### Considerations
-This board was produced for development and testing, so it is lacking a few nice to haves that will be included in version 2.0.
 1. USB-C port is power only, no data
 2. In order to flash the board you will need to use a <a href="https://www.amazon.com/gp/product/B08BLKBK1K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1" target="_blank">USB to TTL cable (4 pin)</a>
 3. There is no BOOT button, instead there are two pins labeled FLASH that need to be tied together when flashing
