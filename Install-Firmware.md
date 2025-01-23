@@ -1,7 +1,7 @@
 ### Hardware Versions
 | Version | Release Date |
 |:--------:|:------------:|
-| Version 1.0 | 12/12/2024 |
+| 1.0 | 12/12/2024 |
 
 <br>
 
