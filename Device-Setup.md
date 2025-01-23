@@ -6,9 +6,9 @@
 <br>
 
 ### Considerations
-1. USB-C port is power only, no data
-2. In order to flash the board you will need to use a <a href="https://www.amazon.com/gp/product/B08BLKBK1K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1" target="_blank">USB to TTL cable (4 pin)</a>
-3. There is no BOOT button, instead there are two pins labeled FLASH that need to be tied together when flashing
+* USB-C port is power only, no data
+* In order to flash the board you will need to use a <a href="https://www.amazon.com/gp/product/B08BLKBK1K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1" target="_blank">USB to TTL cable (4 pin)</a>
+* There is no BOOT button, instead there are two pins labeled FLASH that need to be tied together when flashing
 
 <br>
 
