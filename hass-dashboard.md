@@ -1,3 +1,6 @@
+<img width="1178" alt="hass_dashboard" src="https://github.com/user-attachments/assets/450c8b72-4bf9-43f3-8ccc-10c4f5835708" />
+
+
 ### Example Dashboard
 #### YAML
 ```
