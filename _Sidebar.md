@@ -9,7 +9,7 @@
 * [Advanced Configuration](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration)
 
 **Home Assistant**
-* [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-setup)
+* [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/Add-Device-to-Home-Assistant)
 * [Dashboard Example](https://github.com/jpecsi/hopperhawk/wiki/Dashboard-Example)
 * [Notification Example](https://github.com/jpecsi/hopperhawk/wiki/Notification-Example)
 
