@@ -2,6 +2,7 @@
 * [Home](https://github.com/jpecsi/hopperhawk/wiki)
 * [Accessories](https://github.com/jpecsi/hopperhawk/wiki/accessories)
 * [Support](https://github.com/jpecsi/hopperhawk/wiki/support)
+* [Buy on Tindie](https://www.tindie.com/products/sidelinedata/hopperhawk/)
 
 **Device Setup**
 * [Install Firmware](https://github.com/jpecsi/hopperhawk/wiki/install-firmware)
@@ -16,5 +17,5 @@
 
 <br>
 
-[Buy on Tindie](https://www.tindie.com/products/sidelinedata/hopperhawk/)
+
 
