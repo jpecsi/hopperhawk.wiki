@@ -1,12 +1,3 @@
-## Dashboard Page
-<img width="1178" alt="hass_dashboard" src="https://github.com/user-attachments/assets/450c8b72-4bf9-43f3-8ccc-10c4f5835708" />
-
-### YAML
-```
-code
-```
-
-
 ## Entities Card
 <img width="500" alt="entities" src="https://github.com/user-attachments/assets/fd805751-8088-46bb-a2bd-edc4bf28fd7a" />
 
@@ -37,12 +28,10 @@ cards:
       - entity: button.hopperhawk_take_measurement
         name: Take a Measurement
 title: Pellet Smoker
-
-
 ```
 
 
-### Exposed Entities
+## Exposed Entities
 | Entity Name | Entity ID | Data |
 |:--|:--|:--|
 | Hopper Level | sensor.hopperhawk_hopper_level | Distance from sensor to pellets (millimeters) |
