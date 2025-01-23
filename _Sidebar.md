@@ -5,7 +5,13 @@
 
 <br>
 
-**Instructions**
+**Home Assistant**
 * [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hardware-setup)
 * [Home Assistant](https://github.com/jpecsi/hopperhawk/wiki/home-assistant)
+
+<br>
+
+**Device Setup**
+* [Install Firmware](https://github.com/jpecsi/hopperhawk/wiki/device-setup)
+* [Setup Wi-Fi](https://github.com/jpecsi/hopperhawk/wiki/wifi-setup)
 * [Advanced Configuration](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration)
