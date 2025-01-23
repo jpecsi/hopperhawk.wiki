@@ -14,5 +14,7 @@
 * [Notification Example](https://github.com/jpecsi/hopperhawk/wiki/Notification-Example)
 
 
+<br>
 
+[Buy on Tindie](https://www.tindie.com/products/sidelinedata/hopperhawk/)
 
