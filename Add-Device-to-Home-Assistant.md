@@ -17,8 +17,9 @@ _All configuration sections assume that HopperHawk has the latest compatible fir
 
 6. Once HopperHawk appears as a discoverable device, click `Configure` and add it
 
+<br>
 
-### Exposed Entities
+## Exposed Entities
 | Entity Name | Entity ID | Data |
 |:--|:--|:--|
 | Hopper Level | sensor.hopperhawk_hopper_level | Distance from sensor to pellets (millimeters) |
