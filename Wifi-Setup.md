@@ -1,4 +1,4 @@
-### Configure via Serial
+## Configure via Serial
 1. Connect your USB to TTL cable to the 4 pin header on the board (do not plug into your computer yet)
 ```
 5v -> 5v
@@ -17,7 +17,7 @@ If you are not using Home Assistant, you should be able to reach the web interfa
 
 <br>
 
-### Configure via Wireless
+## Configure via Wireless
 The serial connection is _technically_ more secure as the built in hotspot/captive portal does not support SSL/TLS so all data is sent unencrypted. However, due to the fact that you are connecting a single device to the hotspot to provide wireless credentials the risk is incredibly low. 
 
 1. Turn on HopperHawk and wait 30-45 seconds
