@@ -6,7 +6,7 @@
 <br>
 
 **Home Assistant**
-* [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hardware-setup)
+* [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-setup)
 * [Home Assistant](https://github.com/jpecsi/hopperhawk/wiki/home-assistant)
 
 <br>
