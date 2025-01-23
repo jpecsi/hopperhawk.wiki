@@ -4,6 +4,7 @@
 * [Support](https://github.com/jpecsi/hopperhawk/wiki/support)
 
 <br>
+
 **Device Setup**
 * [Install Firmware](https://github.com/jpecsi/hopperhawk/wiki/device-setup)
 * [Setup Wi-Fi](https://github.com/jpecsi/hopperhawk/wiki/wifi-setup)
