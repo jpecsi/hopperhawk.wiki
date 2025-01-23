@@ -6,16 +6,8 @@ HopperHawk is an ESPHome-based smart monitoring device that continuously measure
 Not using Home Assistant? Not a problem! HopperHawk has a simple built in web interface that you can use to check in on your hopper level.
 
 
-### Measurements/Refresh Rate
+<img width="589" alt="hass_dashboard" src="https://github.com/user-attachments/assets/be4c7c86-f484-4c55-855c-41f9a9901ce5" />
 
-Note: _These frequencies can be customized by manually uploading the ESPHome configuration file to a fresh ESPHome install (more information is [provided here](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration))_
-
-| Statistic | Frequency |
-| :-------: | :-------- |
-| Battery Voltage | 10 Minutes |
-| Battery Remaining (%) | 10 Minutes | 
-| Hopper Level | 15 Minutes |
-| Pellets Remaining (%) | 15 Minutes |
 
 
 ### Where can I get one?
