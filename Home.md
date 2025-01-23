@@ -18,5 +18,5 @@ Note: _These frequencies can be customized by manually uploading the ESPHome con
 | Pellets Remaining (%) | 15 Minutes |
 
 
-## Where can I get one?
+### Where can I get one?
 [You can buy HopperHawk on my Tindie store!](https://www.tindie.com/products/sidelinedata/hopperhawk/)
