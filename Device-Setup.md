@@ -1,3 +1,4 @@
+## Hardware Versions
 | Version | Release Date |
 |:--------:|:------------:|
 | [1.0](#version-10) | 12/12/2024 |
@@ -9,6 +10,7 @@
 2. In order to flash the board you will need to use a <a href="https://www.amazon.com/gp/product/B08BLKBK1K/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1" target="_blank">USB to TTL cable (4 pin)</a>
 3. There is no BOOT button, instead there are two pins labeled FLASH that need to be tied together when flashing
 
+<br>
 
 ### Install the Firmware
 Note: Out of the box, HopperHawk should be flashed with the latest compatible version of the firmware. Use these steps if you are experiencing issues or need to factory reset the device. Before proceeding, be sure to [download the latest compatible firmware.](https://github.com/jpecsi/hopperhawk/releases/)
