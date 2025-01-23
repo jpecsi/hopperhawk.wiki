@@ -7,8 +7,8 @@
 
 **Home Assistant**
 * [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-setup)
-* [Dashboard Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-dashboard)
-* [Automation Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-automation)
+* [Dashboard Example](https://github.com/jpecsi/hopperhawk/wiki/hass-dashboard)
+* [Notification Example](https://github.com/jpecsi/hopperhawk/wiki/hass-automation)
 
 <br>
 
