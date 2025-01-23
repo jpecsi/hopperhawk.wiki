@@ -1,7 +1,7 @@
 ## Configuration
 _All configuration sections assume that HopperHawk has the latest compatible firmware running and is connected to your home network._
 
-### Add the Device to Home Assistant
+
 1. Turn HopperHawk **ON**
 2. Login to Home Assistant
 3. Install the `ESPHome` add-on via the add-on store in Home Assistant
