@@ -4,6 +4,10 @@
 * [Support](https://github.com/jpecsi/hopperhawk/wiki/support)
 
 <br>
+**Device Setup**
+* [Install Firmware](https://github.com/jpecsi/hopperhawk/wiki/device-setup)
+* [Setup Wi-Fi](https://github.com/jpecsi/hopperhawk/wiki/wifi-setup)
+* [Advanced Configuration](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration)
 
 **Home Assistant**
 * [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-setup)
@@ -12,7 +16,4 @@
 
 <br>
 
-**Device Setup**
-* [Install Firmware](https://github.com/jpecsi/hopperhawk/wiki/device-setup)
-* [Setup Wi-Fi](https://github.com/jpecsi/hopperhawk/wiki/wifi-setup)
-* [Advanced Configuration](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration)
+
