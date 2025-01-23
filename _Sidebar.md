@@ -11,7 +11,7 @@
 **Home Assistant**
 * [Device Setup](https://github.com/jpecsi/hopperhawk/wiki/hass-setup)
 * [Dashboard Example](https://github.com/jpecsi/hopperhawk/wiki/Dashboard-Examples)
-* [Notification Example](https://github.com/jpecsi/hopperhawk/wiki/hass-automation)
+* [Notification Example](https://github.com/jpecsi/hopperhawk/wiki/Notification-Example)
 
 
 
