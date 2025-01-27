@@ -5,4 +5,8 @@ HopperHawk is an ESPHome-based smart monitoring device that continuously measure
 
 <img width="1178" alt="hass_dashboard" src="https://github.com/user-attachments/assets/be4c7c86-f484-4c55-855c-41f9a9901ce5" />
 
+<br>
+
 Not using Home Assistant? Not a problem! HopperHawk has a simple built in web interface that you can use to check in on your hopper level.
+
+![esphome_view](https://github.com/user-attachments/assets/fac566f9-c79f-4ce0-a1c5-644255e19c85)
