@@ -1,5 +1,5 @@
 ## Methods
-* Configure via Serial Connection
+* [Configure via Serial Connection](https://github.com/jpecsi/hopperhawk/wiki/Wifi-Setup#configure-via-serial)
 * Configure Wirelessly
 
 
