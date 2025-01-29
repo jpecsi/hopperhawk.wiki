@@ -3,7 +3,7 @@
 ## Where am I?
 Welcome! This is the documentation for HopperHawk! This Wiki will contain all of the necessary information for managing a HopperHawk device (e.g. firmware flashing, wifi configuration, Home Assistant configurations, etc.). 
 
-* If you already bought HopperHawk head straight to the WiFi setup page because your device already has the latest firmware installed!
+* If you already bought HopperHawk [head straight to the WiFi setup page](https://github.com/jpecsi/hopperhawk/wiki/wifi-setup#configure-via-wireless) because your device already has the latest firmware installed!
 * If you haven't purchased HopperHawk yet, feel free to poke around and learn more about it! You can [see it here](https://hopperhawk.dev) and [purchase it here](https://www.tindie.com/products/sidelinedata/hopperhawk/)
 
 ## What is HopperHawk?
