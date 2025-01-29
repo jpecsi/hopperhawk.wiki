@@ -4,7 +4,7 @@
 * [Support](https://github.com/jpecsi/hopperhawk/wiki/support)
 * [Buy on Tindie](https://www.tindie.com/products/sidelinedata/hopperhawk/)
 
-**Device Setup**
+**Device Management**
 * [Install Firmware](https://github.com/jpecsi/hopperhawk/wiki/install-firmware)
 * [Setup Wi-Fi](https://github.com/jpecsi/hopperhawk/wiki/wifi-setup)
 * [Advanced Configuration](https://github.com/jpecsi/hopperhawk/wiki/advanced-configuration)
