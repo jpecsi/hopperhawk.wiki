@@ -1,3 +1,11 @@
+## Methods
+* Configure via Serial Connection
+* Configure Wirelessly
+
+
+***
+
+
 ## Configure via Serial
 1. Connect your USB to TTL cable to the 4 pin header on the board (do not plug into your computer yet)
 ```
