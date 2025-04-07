@@ -10,7 +10,7 @@ Welcome! This is the documentation for HopperHawk! This Wiki will contain all of
 HopperHawk is an ESPHome-based smart monitoring device that continuously measures the pellet level in your smoker's hopper and reports real-time fill status directly to Home Assistant. This integration enables automated low-fuel notifications, ensuring your long smoking sessions never run out of pellets unexpectedly. The device supports an 18650 Li-ion battery with approximately 36 hours of operational battery life, making it a reliable, wireless solution for both overnight and extended smoking sessions. 
 
 
-![product_image](https://github.com/user-attachments/assets/578b2930-7cf4-4090-b7cf-9f44f7f8a403)
+<p align="center"><img width="250" alt="HopperHawk" src="https://github.com/user-attachments/assets/578b2930-7cf4-4090-b7cf-9f44f7f8a403"></p>
 
 <br>
 
