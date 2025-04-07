@@ -1,5 +1,6 @@
 **📋 Details**
 * [Home](https://github.com/jpecsi/hopperhawk/wiki)
+* [Repository](https://github.com/jpecsi/hopperhawk)
 * [Accessories](https://github.com/jpecsi/hopperhawk/wiki/accessories)
 * [Support](https://github.com/jpecsi/hopperhawk/wiki/support)
 * [Buy on Tindie](https://www.tindie.com/products/sidelinedata/hopperhawk/)
